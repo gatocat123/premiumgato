@@ -154,8 +154,6 @@ https://stream.adysweb.com/stream_hls.php?v=ULsNdXNT8TTf
 #EXTINF:-1 group-title="Mexico Premium" tvg-logo="https://i.imgur.com/ChCZTYh.jpeg", Videorola
 https://stream.adysweb.com/stream_hls.php?v=t_Ylj7IOXG9w
 
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/PZwl02L.jpeg",Canal Hch
-https://live.streamhch.com/live/streams/hch1.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/kexHiw9.jpeg", Canal 11 Tv
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8?did=r1us1435169809d133d5ffdcc30cd169887efe992d0348&ndvc=0
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/aotV8QE.png", Telepais
@@ -171,9 +169,9 @@ https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/PKOcveY.png",Best Clasicos Tv
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/1xazsdm.png", Retrox Tv
-https://stream-retroxtv.site/w/NzjmIR0BmmE5WHUdU0jwTpWm.m3u8
+https://stream-retroxtv.site/w/dmSS7B6F1veO8aDseJmZytl9.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/1M6l9Mn.png", Retro Tv
-https://live20.bozztv.com/akamaissh101/ssh101/tvretropalmares/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/jVYpSeV.jpeg", Retro Tv Online
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/AsuKmYn.png", Telered
@@ -181,31 +179,19 @@ https://k20.usastreams.com:8081/telered/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/eLrgrcN.jpeg", Magic Kids Ok
 https://kali.vdopanel.com:3957/stream/play.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/bdw0fPu.jpeg", Delmi Tv
-https://live20.bozztv.com/giatvplayout7/giatv-210634/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/Gi5O2bo.jpeg",Tele Brunca
 https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/chunklist_w42089366.m3u8
-#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/HAScxrJ.png", The Big
-https://live20.bozztv.com/giatvplayout7/giatv-209642/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Niños;24/7" tvg-logo="https://i.imgur.com/4Hwx8ef.png", Pitufo Tv
-https://stream.ads.ottera.tv/cl/261107dbna617rjres73aa9qpg/1280x720_3071200_0_f.m3u8?i=475_11855
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4211
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/ndoiYV3.png", Chinola
 https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/LJVHnDj.png", Alegre Tv
 https://live20.bozztv.com/giatvplayout7/giatv-208730/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/OTwTMQU.jpeg", Frecuencia Musical
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
-#EXTINF:-1 group-title="Mexico Premium" tvg-logo="https://i.imgur.com/oNQZpTs.jpeg", Dinosaurios Tv
-https://live20.bozztv.com/giatvplayout7/giatv-209644/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/PqfABxQ.png",Mega Tv
 https://live20.bozztv.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Niños;24/7" tvg-logo="https://i.imgur.com/UJkqLq6.jpeg", Los Simpson
-https://lbgo.bozztv.com/ssh101/ssh101/simplat/chunks.m3u8?lb_backend_hint=6
-#EXTINF:-1 group-title="Niños;24/7" tvg-logo="https://i.imgur.com/MTreOzv.jpeg", Cuentos De La Cripta
-https://live20.bozztv.com/giatvplayout7/giatv-210858/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Niños ;24/7" tvg-logo="https://i.imgur.com/jgRRVSx.jpeg", Dragon Ball Super
-https://live20.bozztv.com/akamaissh101/ssh101/dbsuperlat/chunks.m3u8
-#EXTINF:-1 group-title="Niños;24/7" tvg-logo="https://i.imgur.com/eRZkL5H.jpeg", Dragon ball
-https://live20.bozztv.com/giatv/giatv-dball/dball/chunks.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/QxTXMwT.jpeg", Energeek Retro
 https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/lnMMQSL.png", Energeek Fan
@@ -214,12 +200,6 @@ https://cl-2.backend.energeek.cl/bkp/egfanweb/tracks-v1a1/mono.ts.m3u8?token=W3b
 https://live20.bozztv.com/giatvplayout7/giatv-208817/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/9FfxZad.jpeg", Orbit Tv
 https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/4IH1BqR.jpeg", Gogoplay Tv
-https://183.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
-#EXTINF:-1 group-title="24/7" tvg-logo="https://i.imgur.com/USmX6ZP.jpeg", Chespirito Tv
-https://live20.bozztv.com/giatvplayout7/giatv-211111/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="24/7" tvg-logo="https://i.imgur.com/vLluiT4.jpeg", El Chavo Tv
-https://live20.bozztv.com/giatvplayout7/giatv-208870/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/mZgThkD.png", Neo Tv
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 #EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/UxS0iaI.jpeg", Megacine Tv
@@ -242,8 +222,6 @@ https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 #EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/drowLsw.png", Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/chunklist_w1923738739_b413000_sleng.m3u8
-#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/qX6Aduv.png", Zyoom tv
-https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/IdbFu5l.jpeg", Canal 21 Chile
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/3FZFKh4.png",Gen Tv
@@ -256,22 +234,12 @@ https://v1.tustreaming.cl/emociontv/index.m3u8?PlaylistM3UCL
 https://freya.mivideo.pro/centraltv/video.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/E943Nms.png",Fortaleza Tv
 https://multimedia.fortalezatv.cl/video/video.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Chile;Niños" tvg-logo="https://i.imgur.com/QytANnZ.jpeg", Peliskids
-https://live20.bozztv.com/akamaissh101/ssh101/monitvhd/playlist.m3u8
 #EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/RYXdzzR.jpeg", Tom Y Jerry
 https://hls.chiletvapp.com/tomyjerry/stream.m3u8
 #EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/R7JCNQS.jpeg", Pitufo Tv
 http://proxycl.chiletvapp.com:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/i4g7TgR.jpeg",Los Simpson
-https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
 #EXTINF:-1 group-title="Chile;Niños" tvg-logo="https://i.imgur.com/RAO0fQb.jpeg", Locomotion Tv
-https://live20.bozztv.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Peliculas;24/7" tvg-logo="https://i.imgur.com/J9iW8ow.jpeg", Peliculas Mcu
-https://lbgo.bozztv.com/ssh101/ssh101/imcu/chunks.m3u8?lb_backend_hint=7
-#EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/bPCxPyh.jpeg", Dragon Ball
-https://lbgo.bozztv.com/ssh101/ssh101/dbslat/playlist.m3u8
-#EXTINF:-1 group-title="Chile;24/7" tvg-logo="https://i.imgur.com/XvIDOA1.jpeg", El Chavo Del 8
-https://live20.bozztv.com/giatvplayout7/giatv-208870/playlist.m3u8
+http://146.19.49.197:81/live/loco.m3u8
 #EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/iUznm4Z.jpeg", El Chavo Animado
 https://hls.chiletvapp.com/elchavo/stream.m3u8
 #EXTINF:-1 group-title="Chile;Niños;24/7" tvg-logo="https://i.imgur.com/gll91HN.jpeg", El Gallo Claudio

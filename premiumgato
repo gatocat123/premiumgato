@@ -388,6 +388,114 @@ https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8
 https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8
 #EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/jHeS3SZ.png", Omega Radio
 https://v2.tustreaming.cl/broadcastingtx/index.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/DPLK1Uy.png", Estacion Winners Tv
+https://stmv7.voxtvhd.com.br/winnertv/winnertv/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/jtx96a5.jpeg", Ent Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/a3ddpEg.png", Ent Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/QT8awyC.png",Ent Family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/PVXCUmz.jpeg",Ent Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/b3FeF3U.png", Ent Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Pelis" tvg-logo="https://i.imgur.com/Km1nYrS.jpeg", Ent Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/j4Eoe6p.png", Ent Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/d5aQhju.png", Ent Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/Uiwu9ep.png", Totalmusic
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/pIP8lOW.jpeg", Totalmusic 80's
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/qEELTL9.png",Totalmusic 2000s
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/zFtAJu3.jpeg", Zoytvplus
+https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8?ZoyMilton
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/hFuWdba.jpeg", Ame Tv
+https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/hLJbiLI.png",Canal Red+ Colombia
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cUzc8Hi.jpeg", Canal Ceacom
+https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/pkr8mZJ.png", Upea Tv
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/c8SMlNw.png", Zuraca Tv
+https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/2D34eLH.jpeg", Canal 4 Satel
+https://server.asilivehd.com/live/canal4tv.m3u8
+#EXTINF:-1 group-title="Religioso" tvg-logo="https://i.imgur.com/ik90lpv.png", Bendicion Channel
+https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/muLviuL.jpeg", Isla Tv
+https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/6SkYPO3.jpeg", Tv3 La Plata
+https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/4Iy5srP.jpeg", Kalu Tv
+https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/D53HbPx.png",Canal Anc Television
+https://live.amelbatv.co:81/anctvlive/index.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/YOI0NJY.jpeg", Canal Stv Sarapiquitv
+https://lstv.duckdns.org:449/hls/stv.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/4iAdteO.png", Canal 10 Costa Rica
+https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
+#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/4dn3eiW.jpeg", Canal Clasicos Animados
+https://183.giatvcdn.com/giatvplayout7/giatv-209599/index.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/pwuwbcB.png", Red Tv
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/suV7qjw.png", Tl+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/MYUFWNQ.jpeg", Univers Tv
+https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://https://i.imgur.com/hbsBpT0.jpeg Friki
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/X5XgBcF.jpeg", Bcn Gospel Tv
+https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/83W8ZrH.jpeg", Sil Tv
+https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/JroWt0J.png", Gtv
+https://guastream.com:3954/multi_live/play.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/YkVV3cE.jpeg", Teleclasica
+https://183.giatvcdn.com/ssh101/ssh101/teleclasik/playlist.m3u8
+#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/1Icz1YC.png", Dreiko Tv
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/oILYFvJ.png", Mi Tv
+https://rds3.desdeparaguay.net/mitv/mitv/chunklist_w757160878.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/pgTkl77.png", Unicentro Tv
+https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/MGirC6O.jpeg", Nzk Television
+https://eu1.servers10.com:8081/8258/index.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/w3yqcKA.png", Solar Television
+https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/1DFbylr.png", Genios Tv
+https://sc3.wasidata.com/Genios2_1902/video.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/f4rz6Av.png", Rselvatv
+https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/Re3xwXQ.jpeg", Canal Dtv+ Chincha
+https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/1szZP6y.png", Canal Hmtv
+https://cdnfox.hostlagarto.com/hmtv/index.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/2K6m8eR.jpeg", Oepm
+https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/HActiv7.jpeg", Tvo
+https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cnqgmh6.png", Canal 10 Gh Tv
+https://cdnfox.hostlagarto.com/ghtelevision/index.m3u8
+#EXTINF:-1 group-title="Peliculas" tvg-logo="https://i.imgur.com/WDYfy92.png", Femenina Tv
+https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/hSskgBa.png", Nexxo Tv
+https://edge.essastream.com/nexxontv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/6864Oap.png", Canal 12 Telecanal
+https://cdnfox.hostlagarto.com/ghtelevision/index.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/OJZ2TQc.jpeg", Canal 3 Vision 3000
+https://ss2.tvrdomi.com:1936/vision3000/vision3000/chunklist_w36971973.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/phUh7HC.png", Canal 43 Telenovisa
+https://cdnfox.hostlagarto.com/telenonisa43/index.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/t36otto.jpeg", A7 Tv
+https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/WJER0wG.png", Inter Tv
+https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 
 
 #EXTINF:0 tvg-country="Gt" tvg-logo="https://i.imgur.com/j7f0lgE.png" group-title="Peliculas",Vision Tv

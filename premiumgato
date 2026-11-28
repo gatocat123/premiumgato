@@ -496,6 +496,20 @@ https://cdnfox.hostlagarto.com/telenonisa43/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/WJER0wG.png", Inter Tv
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
+#EXTINF:-1 group-title="Niños" tvg-logo="https://i.imgur.com/zMvVomH.png", Cartoon Tv Classic
+https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?hdnts=st=1795744291~exp=1795765891~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/*!/payload/yupptvott_61_-1_1ab99093-9246-93dc-6166-aaf0f6a2b1e5_MX_131.196.246.186_yupptv_1_channel_6591_-1/*~data=yupptvott_61_-1_1ab99093-9246-93dc-6166-aaf0f6a2b1e5_MX_131.196.246.186_yupptv_1_channel_6591_-1~hmac=94d018856daea37479f5f1538e7f0282dda70a310add0540af62d0d76bc4f997&ads.content_custom_3_param=yuppfastint&ads.ip=131.196.246.186&did=1ab99093-9246-93dc-6166-aaf0f6a2b1e5&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.content_custom_1_param=&ads.channel=6591&ads.channel_name=CARTOONTVCLASSICS&ads.language=ENG&content_custom_2_param=fusion-mobilebrowser&ads.user=0&ads.ua=Mozilla/5.0(Linux;Android16;2409FPCC4GBuild/BP2A.250605.031.A3;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/157.0.8103.50MobileSafari/537.36
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/tUFwkrz.jpeg", Tv Retro Music
+https://vdochile.com:3864/stream/play.m3u8?_=1795747285392
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/4s4j1IN.jpeg",Recuerdos Retro
+https://panel.tvstream.cl:1936/8034/8034/playlist.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/6cWLQ73.jpeg",Retro Plus Tv
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
+EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/XQah6Cn.png", Retro Plus Tv 2
+http://181.119.97.124:8080/play/a00n/index.m3u8
+#EXTINF:-1 group-title="Musica" tvg-logo="https://i.imgur.com/4LrYNfc.jpeg", Retro Plus Tv 3
+http://181.119.97.124:8080/play/retroplus_3/index.m3u8
+#EXTINF:-1 group-title="Mexico" tvg-logo="https://i.imgur.com/zBJILGY.png", Tv Retro Mx
+https://stmv1.novacasthd.in/francisco8203/francisco8203/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Unetev HD" tvg-logo="https://i.ibb.co/YDQQng7/Logo-Unetev.png" group-title="Anime",Unetev HD
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gLsvbNM5/Fox-Kids.png" group-title="Anime",Fox Kids HD Latino
